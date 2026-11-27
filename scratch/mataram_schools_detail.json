@@ -1,0 +1,362 @@
+[
+  {
+    "name": "SMA NEGERI 1 MATARAM",
+    "npsn": "50204503",
+    "principal": "Burhanudin",
+    "akreditasi": "A",
+    "grade12": 459,
+    "totalStudents": 1434,
+    "type": "SMA Negeri",
+    "sekolah_id": "56de084f-a829-4a3c-a2db-bfd196804553"
+  },
+  {
+    "name": "SMAN 2 MATARAM",
+    "npsn": "50204517",
+    "principal": "Abdul Kadir Alaydrus",
+    "akreditasi": "A",
+    "grade12": 515,
+    "totalStudents": 1658,
+    "type": "SMA Negeri",
+    "sekolah_id": "32bbfe4a-062a-41ca-bed1-1426ebbb222f"
+  },
+  {
+    "name": "SMAN 3 MATARAM",
+    "npsn": "50204512",
+    "principal": "Yuspita Martiningrum",
+    "akreditasi": "A",
+    "grade12": 480,
+    "totalStudents": 1579,
+    "type": "SMA Negeri",
+    "sekolah_id": "4c27cba9-42cb-48c5-841d-81a477351715"
+  },
+  {
+    "name": "SMAN 4 MATARAM",
+    "npsn": "50204516",
+    "principal": "Jauhari Khalid",
+    "akreditasi": "A",
+    "grade12": 334,
+    "totalStudents": 934,
+    "type": "SMA Negeri",
+    "sekolah_id": "a768532b-8b2f-4e22-949b-2082bb3c130e"
+  },
+  {
+    "name": "SMAN 5 MATARAM",
+    "npsn": "50204515",
+    "principal": "Siti Nurhani",
+    "akreditasi": "A",
+    "grade12": 428,
+    "totalStudents": 1439,
+    "type": "SMA Negeri",
+    "sekolah_id": "3737fb68-c9eb-4493-8e2f-520eb2b25f3e"
+  },
+  {
+    "name": "SMAN 6 MATARAM",
+    "npsn": "50204514",
+    "principal": "Moh. Ridwan",
+    "akreditasi": "A",
+    "grade12": 397,
+    "totalStudents": 1215,
+    "type": "SMA Negeri",
+    "sekolah_id": "6e7b46ab-05fc-41d4-96d6-a88138b18af0"
+  },
+  {
+    "name": "SMAN 7 MATARAM",
+    "npsn": "50204513",
+    "principal": "Ridha Rosalina",
+    "akreditasi": "A",
+    "grade12": 378,
+    "totalStudents": 1210,
+    "type": "SMA Negeri",
+    "sekolah_id": "0aec1ea3-b9aa-4f13-8c93-c2b54a3de1b8"
+  },
+  {
+    "name": "SMAN 8 MATARAM",
+    "npsn": "50204511",
+    "principal": "Sunoto",
+    "akreditasi": "A",
+    "grade12": 303,
+    "totalStudents": 1051,
+    "type": "SMA Negeri",
+    "sekolah_id": "dff25dcc-0a06-434c-a19e-398bd61fd173"
+  },
+  {
+    "name": "SMAN 9 MATARAM",
+    "npsn": "69980935",
+    "principal": "Nengah Istiqomah",
+    "akreditasi": "B",
+    "grade12": 318,
+    "totalStudents": 1022,
+    "type": "SMA Negeri",
+    "sekolah_id": "eef1a7e4-02b9-497a-ad5a-f2b56a8385fa"
+  },
+  {
+    "name": "SMAN 10 MATARAM",
+    "npsn": "69980934",
+    "principal": "M. Furkan",
+    "akreditasi": "B",
+    "grade12": 161,
+    "totalStudents": 355,
+    "type": "SMA Negeri",
+    "sekolah_id": "39a5dd67-2b45-4099-ac04-2c9786b19e86"
+  },
+  {
+    "name": "SMA NEGERI 11 MATARAM",
+    "npsn": "70001605",
+    "principal": "Arofiq",
+    "akreditasi": "B",
+    "grade12": 40,
+    "totalStudents": 149,
+    "type": "SMA Negeri",
+    "sekolah_id": "c6a59faf-8fb6-4b94-88fa-cb4ccd43c97f"
+  },
+  {
+    "name": "SMKN 1 MATARAM",
+    "npsn": "50204507",
+    "principal": "Ruslan",
+    "akreditasi": "A",
+    "grade12": 265,
+    "totalStudents": 878,
+    "type": "SMK Negeri",
+    "sekolah_id": "c1001cf6-f2eb-4960-8c31-684a8dea50cd"
+  },
+  {
+    "name": "SMKN 2 MATARAM",
+    "npsn": "50204506",
+    "principal": "Munawar",
+    "akreditasi": "A",
+    "grade12": 549,
+    "totalStudents": 1466,
+    "type": "SMK Negeri",
+    "sekolah_id": "db4fc7a9-cdc2-4d02-b5f1-9147e82a0527"
+  },
+  {
+    "name": "SMKN 3 MATARAM",
+    "npsn": "50204505",
+    "principal": "Sulman Haris",
+    "akreditasi": "A",
+    "grade12": 658,
+    "totalStudents": 2107,
+    "type": "SMK Negeri",
+    "sekolah_id": "c17de61a-6a48-4aef-ad8f-4963b196a3d7"
+  },
+  {
+    "name": "SMKN 4 MATARAM",
+    "npsn": "50204504",
+    "principal": "Iwan Supriady",
+    "akreditasi": "A",
+    "grade12": 427,
+    "totalStudents": 1329,
+    "type": "SMK Negeri",
+    "sekolah_id": "ae61578c-6506-41d3-b010-47ef09b81b61"
+  },
+  {
+    "name": "SMKN 5 MATARAM",
+    "npsn": "50204465",
+    "principal": "H.istiqlal",
+    "akreditasi": "A",
+    "grade12": 304,
+    "totalStudents": 1254,
+    "type": "SMK Negeri",
+    "sekolah_id": "f44e7665-26b6-460a-b289-657068a8f849"
+  },
+  {
+    "name": "SMKN 6 MATARAM",
+    "npsn": "50204487",
+    "principal": "Sri Wahyuni",
+    "akreditasi": "B",
+    "grade12": 155,
+    "totalStudents": 469,
+    "type": "SMK Negeri",
+    "sekolah_id": "e1277fd4-2efe-4f1f-a443-b011b3ec8484"
+  },
+  {
+    "name": "SMKN 7 MATARAM",
+    "npsn": "50204486",
+    "principal": "Kaswadi",
+    "akreditasi": "A",
+    "grade12": 242,
+    "totalStudents": 1264,
+    "type": "SMK Negeri",
+    "sekolah_id": "052f89e7-ffbd-4e83-aa32-d6c99db5adbc"
+  },
+  {
+    "name": "SMKPP NEGERI MATARAM",
+    "npsn": "50219969",
+    "principal": "Sugiarta",
+    "akreditasi": "A",
+    "grade12": 92,
+    "totalStudents": 292,
+    "type": "SMK Negeri",
+    "sekolah_id": "0e3c5e74-a2c9-444e-bdd3-77ae6c9ba9c2"
+  },
+  {
+    "name": "SMAS HANG TUAH 3 MATARAM",
+    "npsn": "50204497",
+    "principal": "Muhiddin",
+    "akreditasi": "A",
+    "grade12": 190,
+    "totalStudents": 600,
+    "type": "SMA Swasta",
+    "sekolah_id": "a5799cf5-900f-410e-9d67-02ded31974df"
+  },
+  {
+    "name": "SMAS KATOLIK KUSUMA CAKRANEGARA",
+    "npsn": "50204494",
+    "principal": "Lerisda Sitohang",
+    "akreditasi": "A",
+    "grade12": 160,
+    "totalStudents": 504,
+    "type": "SMA Swasta",
+    "sekolah_id": "4917c99f-d04c-435f-98e9-85e4cefaa3ab"
+  },
+  {
+    "name": "SMAS MUHAMMADIYAH MATARAM",
+    "npsn": "50204491",
+    "principal": "Drs. Muhamad Ardi Samsuri",
+    "akreditasi": "A",
+    "grade12": 190,
+    "totalStudents": 600,
+    "type": "SMA Swasta",
+    "sekolah_id": "d38785d1-e00c-454c-a962-55e33bbb77e4"
+  },
+  {
+    "name": "SMAS SARASWATI MATARAM",
+    "npsn": "50204488",
+    "principal": "Terdata Dapodik 2026",
+    "akreditasi": "C",
+    "grade12": 190,
+    "totalStudents": 600,
+    "type": "SMA Swasta",
+    "sekolah_id": "300362b3-63fa-4175-bc1a-73a112079bfb"
+  },
+  {
+    "name": "SMKS PELAYARAN MATARAM",
+    "npsn": "50204467",
+    "principal": "Terdata Dapodik 2026",
+    "akreditasi": "B",
+    "grade12": 190,
+    "totalStudents": 600,
+    "type": "SMK Swasta",
+    "sekolah_id": "730418b1-15b0-4915-805a-4deb2a989a70"
+  },
+  {
+    "name": "SMKS PARIWISATA MATARAM",
+    "npsn": "50204468",
+    "principal": "I Komang Rena",
+    "akreditasi": "A",
+    "grade12": 75,
+    "totalStudents": 222,
+    "type": "SMK Swasta",
+    "sekolah_id": "c6123933-c82d-4d33-a49d-5075581b1cd8"
+  },
+  {
+    "name": "SMKS BINA BANGSA MATARAM",
+    "npsn": "50204510",
+    "principal": "Terdata Dapodik 2026",
+    "akreditasi": "C",
+    "grade12": 190,
+    "totalStudents": 600,
+    "type": "SMK Swasta",
+    "sekolah_id": "3552115f-cc89-4ba1-81ef-8cc38372f6d4"
+  },
+  {
+    "name": "SMKS MUHAMMADIYAH MATARAM",
+    "npsn": "50204508",
+    "principal": "KASDIN",
+    "akreditasi": "B",
+    "grade12": 13,
+    "totalStudents": 47,
+    "type": "SMK Swasta",
+    "sekolah_id": "5ba3bdff-c346-4a39-b9ee-771b7d376bab"
+  },
+  {
+    "name": "SMA IT Putri Abu Hurairah Mataram",
+    "npsn": "50219668",
+    "principal": "Gunawan Trianto",
+    "akreditasi": "A",
+    "grade12": 110,
+    "totalStudents": 371,
+    "type": "SMA Swasta",
+    "sekolah_id": "466841bf-24d1-48ea-8341-66142f4d66cd"
+  },
+  {
+    "name": "SMA ISLAM TERPADU PUTRA ABU HURAIRAH",
+    "npsn": "69945394",
+    "principal": "Muhamad Saleh Sukiman",
+    "akreditasi": "A",
+    "grade12": 29,
+    "totalStudents": 80,
+    "type": "SMA Swasta",
+    "sekolah_id": "8dd5cca6-1749-4e51-b5be-77fe63cf6706"
+  },
+  {
+    "name": "SMA ISLAM TERPADU ANAK SHOLEH MATARAM",
+    "npsn": "70015183",
+    "principal": "Yuvita Nurma Yuliana",
+    "akreditasi": "A",
+    "grade12": 36,
+    "totalStudents": 121,
+    "type": "SMA Swasta",
+    "sekolah_id": "1dd1040a-a2ea-4ba0-8027-878ba366df3a"
+  },
+  {
+    "name": "SMAS 45 MATARAM",
+    "npsn": "50204501",
+    "principal": "Hidayani",
+    "akreditasi": "C",
+    "grade12": 18,
+    "totalStudents": 35,
+    "type": "SMA Swasta",
+    "sekolah_id": "ffab80ba-51d8-4b12-a658-6e23e10ab39a"
+  },
+  {
+    "name": "SMAS MODEL NURUL JANNAH",
+    "npsn": "50204492",
+    "principal": "M.fahrur Rahman",
+    "akreditasi": "A",
+    "grade12": 32,
+    "totalStudents": 97,
+    "type": "SMA Swasta",
+    "sekolah_id": "96cea395-2796-4b81-a108-34b51831dc0b"
+  },
+  {
+    "name": "SMAS TRISAKTI MATARAM",
+    "npsn": "50204502",
+    "principal": "Anneke Basirang,S.Pd",
+    "akreditasi": "C",
+    "grade12": 1,
+    "totalStudents": 5,
+    "type": "SMA Swasta",
+    "sekolah_id": "5906166e-4a5f-4a87-860d-a1ab92f1c978"
+  },
+  {
+    "name": "SMAS DARUL HIKMAH",
+    "npsn": "50204498",
+    "principal": "Ahmad Zaini",
+    "akreditasi": "B",
+    "grade12": 17,
+    "totalStudents": 52,
+    "type": "SMA Swasta",
+    "sekolah_id": "64f75e62-0e9a-4e82-ae62-6f1baea934be"
+  },
+  {
+    "name": "SMAS DARUL FALAH",
+    "npsn": "50204499",
+    "principal": "Musleh",
+    "akreditasi": "A",
+    "grade12": 115,
+    "totalStudents": 363,
+    "type": "SMA Swasta",
+    "sekolah_id": "2e6fbc8c-cf29-41b0-8b9e-b670707b5938"
+  },
+  {
+    "name": "SMAS NW MATARAM",
+    "npsn": "50204489",
+    "principal": "Lalu Fauzi Haryadi",
+    "akreditasi": "A",
+    "grade12": 9,
+    "totalStudents": 69,
+    "type": "SMA Swasta",
+    "sekolah_id": "ed0ea9de-69e0-46c6-b8e9-aa00c8f2ace2"
+  }
+]

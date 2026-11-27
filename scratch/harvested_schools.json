@@ -1,0 +1,1253 @@
+{
+  "10210853": {
+    "principal": "Marsito",
+    "npsn": "10210853",
+    "name": "SMAN 2 MEDAN",
+    "city": "Kota Medan",
+    "akreditasi": "A",
+    "grade12": 413,
+    "totalStudents": 1275
+  },
+  "10210856": {
+    "principal": "Susianto",
+    "npsn": "10210856",
+    "name": "SMAN 3 MEDAN",
+    "city": "Kota Medan",
+    "akreditasi": "A",
+    "grade12": 428,
+    "totalStudents": 1310
+  },
+  "10210873": {
+    "principal": "Elfi Sahara",
+    "npsn": "10210873",
+    "name": "SMAN 1 MEDAN",
+    "city": "Kota Medan",
+    "akreditasi": "A",
+    "grade12": 425,
+    "totalStudents": 1284
+  },
+  "10210976": {
+    "principal": "May Gloria Sabrina Meliala",
+    "npsn": "10210976",
+    "name": "SMKN 1 MEDAN",
+    "city": "Kota Medan",
+    "akreditasi": "A",
+    "grade12": 394,
+    "totalStudents": 1227
+  },
+  "10212249": {
+    "principal": "Adanan",
+    "npsn": "10212249",
+    "name": "SMKN 1 PADANGSIDIMPUAN",
+    "city": "Kota Padang Sidempuan",
+    "akreditasi": "A",
+    "grade12": 596,
+    "totalStudents": 1858
+  },
+  "10603865": {
+    "principal": "Sugiyono",
+    "npsn": "10603865",
+    "name": "SMA NEGERI 01 PALEMBANG",
+    "city": "Kota Palembang",
+    "akreditasi": "A",
+    "grade12": 430,
+    "totalStudents": 1380
+  },
+  "10801963": {
+    "principal": "Edy Tohadi",
+    "npsn": "10801963",
+    "name": "SMAN 1 PADANGRATU",
+    "city": "Kab. Lampung Tengah",
+    "akreditasi": "B",
+    "grade12": 75,
+    "totalStudents": 217
+  },
+  "11000360": {
+    "principal": "M Syurman Rizal",
+    "npsn": "11000360",
+    "name": "SMAN 1 BATAM",
+    "city": "Kota Batam",
+    "akreditasi": "A",
+    "grade12": 549,
+    "totalStudents": 1548
+  },
+  "20219145": {
+    "principal": "Agung Indaryatno",
+    "npsn": "20219145",
+    "name": "SMKN 3 BANDUNG",
+    "city": "Kota Bandung",
+    "akreditasi": "A",
+    "grade12": 630,
+    "totalStudents": 2029
+  },
+  "20219178": {
+    "principal": "Lilis Yuyun",
+    "npsn": "20219178",
+    "name": "SMKN 1 BANDUNG",
+    "city": "Kota Bandung",
+    "akreditasi": "A",
+    "grade12": 450,
+    "totalStudents": 1485
+  },
+  "20219271": {
+    "principal": "Tanty Erlianingsih",
+    "npsn": "20219271",
+    "name": "SMAN 1 BANDUNG",
+    "city": "Kota Bandung",
+    "akreditasi": "A",
+    "grade12": 385,
+    "totalStudents": 1334
+  },
+  "20219309": {
+    "principal": "Amat Misnadi",
+    "npsn": "20219309",
+    "name": "SMAN 5 BANDUNG",
+    "city": "Kota Bandung",
+    "akreditasi": "A",
+    "grade12": 360,
+    "totalStudents": 1058
+  },
+  "20219327": {
+    "principal": "Solihin",
+    "npsn": "20219327",
+    "name": "SMAN 3 BANDUNG",
+    "city": "Kota Bandung",
+    "akreditasi": "A",
+    "grade12": 352,
+    "totalStudents": 1021
+  },
+  "20220273": {
+    "principal": "Iwan Sutiawan",
+    "npsn": "20220273",
+    "name": "SMKN 1 BOGOR",
+    "city": "Kota Bogor",
+    "akreditasi": "A",
+    "grade12": 408,
+    "totalStudents": 1552
+  },
+  "20220332": {
+    "principal": "Eva Farida",
+    "npsn": "20220332",
+    "name": "SMAN 3 BOGOR",
+    "city": "Kota Bogor",
+    "akreditasi": "A",
+    "grade12": 323,
+    "totalStudents": 1126
+  },
+  "20220342": {
+    "principal": "Atip Suherman",
+    "npsn": "20220342",
+    "name": "SMAN 1 BOGOR",
+    "city": "Kota Bogor",
+    "akreditasi": "A",
+    "grade12": 318,
+    "totalStudents": 1097
+  },
+  "20223020": {
+    "principal": "Mukaromah",
+    "npsn": "20223020",
+    "name": "SMAN 1 BEKASI",
+    "city": "Kota Bekasi",
+    "akreditasi": "A",
+    "grade12": 428,
+    "totalStudents": 1348
+  },
+  "20327966": {
+    "principal": "Rosa Herawati",
+    "npsn": "20327966",
+    "name": "SMA NEGERI 1 SURAKARTA",
+    "city": "Kota Surakarta",
+    "akreditasi": "A",
+    "grade12": 392,
+    "totalStudents": 1176
+  },
+  "20327968": {
+    "principal": "Mujapar",
+    "npsn": "20327968",
+    "name": "SMA NEGERI 3 SURAKARTA",
+    "city": "Kota Surakarta",
+    "akreditasi": "A",
+    "grade12": 416,
+    "totalStudents": 1270
+  },
+  "20328108": {
+    "principal": "Sugiyono",
+    "npsn": "20328108",
+    "name": "SMK NEGERI 2 SURAKARTA",
+    "city": "Kota Surakarta",
+    "akreditasi": "A",
+    "grade12": 782,
+    "totalStudents": 2406
+  },
+  "20328867": {
+    "principal": "Noor Taufiq Saleh",
+    "npsn": "20328867",
+    "name": "SMA NEGERI 1 SEMARANG",
+    "city": "Kota Semarang",
+    "akreditasi": "A",
+    "grade12": 430,
+    "totalStudents": 1280
+  },
+  "20328895": {
+    "principal": "Rusmiyanto",
+    "npsn": "20328895",
+    "name": "SMA NEGERI 3 SEMARANG",
+    "city": "Kota Semarang",
+    "akreditasi": "A",
+    "grade12": 429,
+    "totalStudents": 1287
+  },
+  "20328948": {
+    "principal": "Ummi Rosydiana",
+    "npsn": "20328948",
+    "name": "SMK NEGERI 1 SEMARANG",
+    "city": "Kota Semarang",
+    "akreditasi": "A",
+    "grade12": 586,
+    "totalStudents": 1786
+  },
+  "20401161": {
+    "principal": "Heni Wulan Sari",
+    "npsn": "20401161",
+    "name": "SMAN 1 DEPOK",
+    "city": "Kab. Sleman",
+    "akreditasi": "A",
+    "grade12": 215,
+    "totalStudents": 647
+  },
+  "20401193": {
+    "principal": "Yusuf Supriyanto",
+    "npsn": "20401193",
+    "name": "SMKN 1 DEPOK",
+    "city": "Kab. Sleman",
+    "akreditasi": "A",
+    "grade12": 318,
+    "totalStudents": 962
+  },
+  "20403174": {
+    "principal": "Siti Hajarwati",
+    "npsn": "20403174",
+    "name": "SMAN 1 YOGYAKARTA",
+    "city": "Kota Yogyakarta",
+    "akreditasi": "A",
+    "grade12": 323,
+    "totalStudents": 969
+  },
+  "20403178": {
+    "principal": "Fadiyah Suryani",
+    "npsn": "20403178",
+    "name": "SMAN 3 YOGYAKARTA",
+    "city": "Kota Yogyakarta",
+    "akreditasi": "A",
+    "grade12": 252,
+    "totalStudents": 755
+  },
+  "20403280": {
+    "principal": "Moh Rokhis",
+    "npsn": "20403280",
+    "name": "SMKN 2 YOGYAKARTA",
+    "city": "Kota Yogyakarta",
+    "akreditasi": "A",
+    "grade12": 808,
+    "totalStudents": 2555
+  },
+  "20500479": {
+    "principal": "Irfan",
+    "npsn": "20500479",
+    "name": "SMAN 1 GRESIK",
+    "city": "Kab. Gresik",
+    "akreditasi": "A",
+    "grade12": 435,
+    "totalStudents": 1287
+  },
+  "20606853": {
+    "principal": "Niniek Nurcahya",
+    "npsn": "20606853",
+    "name": "SMAN 1 Tangerang",
+    "city": "Kota Tangerang",
+    "akreditasi": "A",
+    "grade12": 324,
+    "totalStudents": 883
+  },
+  "20606915": {
+    "principal": "Arif Prio Wibowo",
+    "npsn": "20606915",
+    "name": "SMKN 1 Tangerang",
+    "city": "Kota Tangerang",
+    "akreditasi": "A",
+    "grade12": 488,
+    "totalStudents": 1475
+  },
+  "40300203": {
+    "principal": "Muhtar",
+    "npsn": "40300203",
+    "name": "SMKN 1 MAROS",
+    "city": "Kab. Maros",
+    "akreditasi": "A",
+    "grade12": 458,
+    "totalStudents": 1426
+  },
+  "40300278": {
+    "principal": "Amir Bakri",
+    "npsn": "40300278",
+    "name": "SMAN 2 MAROS",
+    "city": "Kab. Maros",
+    "akreditasi": "A",
+    "grade12": 134,
+    "totalStudents": 444
+  },
+  "40300280": {
+    "principal": "Takbir",
+    "npsn": "40300280",
+    "name": "SMAN 1 MAROS",
+    "city": "Kab. Maros",
+    "akreditasi": "A",
+    "grade12": 361,
+    "totalStudents": 1146
+  },
+  "40301034": {
+    "principal": "Islamuddin",
+    "npsn": "40301034",
+    "name": "SMAN 1 GOWA",
+    "city": "Kab. Gowa",
+    "akreditasi": "A",
+    "grade12": 429,
+    "totalStudents": 1109
+  },
+  "40301040": {
+    "principal": "Muchlis Jufri",
+    "npsn": "40301040",
+    "name": "SMKN 1 GOWA",
+    "city": "Kab. Gowa",
+    "akreditasi": "A",
+    "grade12": 515,
+    "totalStudents": 1575
+  },
+  "40301141": {
+    "principal": "Arifuddin",
+    "npsn": "40301141",
+    "name": "SMAN 2 GOWA",
+    "city": "Kab. Gowa",
+    "akreditasi": "A",
+    "grade12": 398,
+    "totalStudents": 1252
+  },
+  "40302668": {
+    "principal": "Muhammad Tahir",
+    "npsn": "40302668",
+    "name": "SMAN 2 BONE",
+    "city": "Kab. Bone",
+    "akreditasi": "A",
+    "grade12": 300,
+    "totalStudents": 940
+  },
+  "40307392": {
+    "principal": "Sudirman Kadir",
+    "npsn": "40307392",
+    "name": "SMAN 5 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 431,
+    "totalStudents": 1292
+  },
+  "40307693": {
+    "principal": "Hariati",
+    "npsn": "40307693",
+    "name": "SMAN 1 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 354,
+    "totalStudents": 1072
+  },
+  "40307694": {
+    "principal": "Mardiah",
+    "npsn": "40307694",
+    "name": "SMAN 2 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 383,
+    "totalStudents": 1206
+  },
+  "40307695": {
+    "principal": "Muhammad Taha Taking",
+    "npsn": "40307695",
+    "name": "SMAN 3 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 132,
+    "totalStudents": 370
+  },
+  "40307696": {
+    "principal": "Hamzah Wakkang",
+    "npsn": "40307696",
+    "name": "SMAN 4 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 240,
+    "totalStudents": 810
+  },
+  "40307697": {
+    "principal": "Mushiruddin",
+    "npsn": "40307697",
+    "name": "SMKN 1 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "B",
+    "grade12": 125,
+    "totalStudents": 429
+  },
+  "40307698": {
+    "principal": "Arsyad",
+    "npsn": "40307698",
+    "name": "SMKN 3 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 254,
+    "totalStudents": 846
+  },
+  "40307702": {
+    "principal": "Anwar Nur",
+    "npsn": "40307702",
+    "name": "SMKN 2 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 378,
+    "totalStudents": 1334
+  },
+  "40307801": {
+    "principal": "Syukur",
+    "npsn": "40307801",
+    "name": "SMAN 1 PALOPO",
+    "city": "Kota Palopo",
+    "akreditasi": "A",
+    "grade12": 418,
+    "totalStudents": 1205
+  },
+  "40307803": {
+    "principal": "HAIRUDDIN",
+    "npsn": "40307803",
+    "name": "SMAN 3 PALOPO",
+    "city": "Kota Palopo",
+    "akreditasi": "A",
+    "grade12": 418,
+    "totalStudents": 1207
+  },
+  "40307844": {
+    "principal": "Ridwan",
+    "npsn": "40307844",
+    "name": "SMKN 1 PALOPO",
+    "city": "Kota Palopo",
+    "akreditasi": "A",
+    "grade12": 504,
+    "totalStudents": 1476
+  },
+  "40307845": {
+    "principal": "Hakim, S.Pd.,M.Pd.",
+    "npsn": "40307845",
+    "name": "SMKN 2 PALOPO",
+    "city": "Kota Palopo",
+    "akreditasi": "A",
+    "grade12": 350,
+    "totalStudents": 1213
+  },
+  "40310832": {
+    "principal": "Muzakkir Damir",
+    "npsn": "40310832",
+    "name": "SMAN 5 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 125,
+    "totalStudents": 387
+  },
+  "40311889": {
+    "principal": "SYAFRUDDIN M",
+    "npsn": "40311889",
+    "name": "SMAN 2 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 420,
+    "totalStudents": 1137
+  },
+  "40311891": {
+    "principal": "Mashari",
+    "npsn": "40311891",
+    "name": "SMAN 3 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 345,
+    "totalStudents": 1075
+  },
+  "40311965": {
+    "principal": "Nur Wahidin",
+    "npsn": "40311965",
+    "name": "SMKN 1 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 442,
+    "totalStudents": 1548
+  },
+  "40311966": {
+    "principal": "Mansyur",
+    "npsn": "40311966",
+    "name": "SMKN 2 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 515,
+    "totalStudents": 1645
+  },
+  "40311967": {
+    "principal": "Faisal",
+    "npsn": "40311967",
+    "name": "SMKN 3 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 358,
+    "totalStudents": 1147
+  },
+  "40312010": {
+    "principal": "Sulihin",
+    "npsn": "40312010",
+    "name": "SMAN 1 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 426,
+    "totalStudents": 1220
+  },
+  "40500913": {
+    "principal": "Nurani Usman",
+    "npsn": "40500913",
+    "name": "SMAN 1 BONEPANTAI",
+    "city": "Kab. Bone Bolango",
+    "akreditasi": "A",
+    "grade12": 160,
+    "totalStudents": 533
+  },
+  "50101103": {
+    "principal": "I Wayan Sudarsana",
+    "npsn": "50101103",
+    "name": "SMKN 1 TABANAN",
+    "city": "Kab. Tabanan",
+    "akreditasi": "A",
+    "grade12": 298,
+    "totalStudents": 863
+  },
+  "50103117": {
+    "principal": "I Kadek Ksama Putra",
+    "npsn": "50103117",
+    "name": "SMKN 2 DENPASAR",
+    "city": "Kota Denpasar",
+    "akreditasi": "A",
+    "grade12": 343,
+    "totalStudents": 977
+  },
+  "50103118": {
+    "principal": "I Wayan Mustika",
+    "npsn": "50103118",
+    "name": "SMKN 1 DENPASAR",
+    "city": "Kota Denpasar",
+    "akreditasi": "A",
+    "grade12": 799,
+    "totalStudents": 2336
+  },
+  "50103125": {
+    "principal": "Kadek Dwi Rustinawati",
+    "npsn": "50103125",
+    "name": "SMA Negeri 3 Denpasar",
+    "city": "Kota Denpasar",
+    "akreditasi": "A",
+    "grade12": 318,
+    "totalStudents": 1007
+  },
+  "50103127": {
+    "principal": "Muhamad Rida",
+    "npsn": "50103127",
+    "name": "SMA Negeri 1 Denpasar",
+    "city": "Kota Denpasar",
+    "akreditasi": "A",
+    "grade12": 429,
+    "totalStudents": 1349
+  },
+  "50204503": {
+    "principal": "Burhanudin",
+    "npsn": "50204503",
+    "name": "SMA NEGERI 1 MATARAM",
+    "city": "Kota Mataram",
+    "akreditasi": "A",
+    "grade12": 459,
+    "totalStudents": 1434
+  },
+  "50204507": {
+    "principal": "Ruslan",
+    "npsn": "50204507",
+    "name": "SMKN 1 MATARAM",
+    "city": "Kota Mataram",
+    "akreditasi": "A",
+    "grade12": 265,
+    "totalStudents": 878
+  },
+  "50204517": {
+    "principal": "Abdul Kadir Alaydrus",
+    "npsn": "50204517",
+    "name": "SMAN 2 MATARAM",
+    "city": "Kota Mataram",
+    "akreditasi": "A",
+    "grade12": 515,
+    "totalStudents": 1658
+  },
+  "50304931": {
+    "principal": "Marselina Tua",
+    "npsn": "50304931",
+    "name": "SMAN 1 KUPANG",
+    "city": "Kota Kupang",
+    "akreditasi": "A",
+    "grade12": 419,
+    "totalStudents": 1276
+  },
+  "50304998": {
+    "principal": "Frengki Aprianus Lesiangi",
+    "npsn": "50304998",
+    "name": "SMKN 1 KUPANG",
+    "city": "Kota Kupang",
+    "akreditasi": "A",
+    "grade12": 670,
+    "totalStudents": 2136
+  },
+  "sman 1 makassar": {
+    "principal": "Sulihin",
+    "npsn": "40312010",
+    "name": "SMAN 1 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 426,
+    "totalStudents": 1220
+  },
+  "sman 2 makassar": {
+    "principal": "SYAFRUDDIN M",
+    "npsn": "40311889",
+    "name": "SMAN 2 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 420,
+    "totalStudents": 1137
+  },
+  "sman 3 makassar": {
+    "principal": "Mashari",
+    "npsn": "40311891",
+    "name": "SMAN 3 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 345,
+    "totalStudents": 1075
+  },
+  "sman 5 makassar": {
+    "principal": "Sudirman Kadir",
+    "npsn": "40307392",
+    "name": "SMAN 5 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 431,
+    "totalStudents": 1292
+  },
+  "smkn 1 makassar": {
+    "principal": "Nur Wahidin",
+    "npsn": "40311965",
+    "name": "SMKN 1 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 442,
+    "totalStudents": 1548
+  },
+  "smkn 2 makassar": {
+    "principal": "Mansyur",
+    "npsn": "40311966",
+    "name": "SMKN 2 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 515,
+    "totalStudents": 1645
+  },
+  "smkn 3 makassar": {
+    "principal": "Faisal",
+    "npsn": "40311967",
+    "name": "SMKN 3 MAKASSAR",
+    "city": "Kota Makassar",
+    "akreditasi": "A",
+    "grade12": 358,
+    "totalStudents": 1147
+  },
+  "sman 1 parepare": {
+    "principal": "Hariati",
+    "npsn": "40307693",
+    "name": "SMAN 1 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 354,
+    "totalStudents": 1072
+  },
+  "sman 2 parepare": {
+    "principal": "Mardiah",
+    "npsn": "40307694",
+    "name": "SMAN 2 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 383,
+    "totalStudents": 1206
+  },
+  "sman 3 parepare": {
+    "principal": "Muhammad Taha Taking",
+    "npsn": "40307695",
+    "name": "SMAN 3 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 132,
+    "totalStudents": 370
+  },
+  "sman 4 parepare": {
+    "principal": "Hamzah Wakkang",
+    "npsn": "40307696",
+    "name": "SMAN 4 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 240,
+    "totalStudents": 810
+  },
+  "sman 5 parepare": {
+    "principal": "Muzakkir Damir",
+    "npsn": "40310832",
+    "name": "SMAN 5 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 125,
+    "totalStudents": 387
+  },
+  "smkn 1 parepare": {
+    "principal": "Mushiruddin",
+    "npsn": "40307697",
+    "name": "SMKN 1 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "B",
+    "grade12": 125,
+    "totalStudents": 429
+  },
+  "smkn 2 parepare": {
+    "principal": "Anwar Nur",
+    "npsn": "40307702",
+    "name": "SMKN 2 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 378,
+    "totalStudents": 1334
+  },
+  "smkn 3 parepare": {
+    "principal": "Arsyad",
+    "npsn": "40307698",
+    "name": "SMKN 3 PAREPARE",
+    "city": "Kota Parepare",
+    "akreditasi": "A",
+    "grade12": 254,
+    "totalStudents": 846
+  },
+  "sman 1 palopo": {
+    "principal": "Syukur",
+    "npsn": "40307801",
+    "name": "SMAN 1 PALOPO",
+    "city": "Kota Palopo",
+    "akreditasi": "A",
+    "grade12": 418,
+    "totalStudents": 1205
+  },
+  "sman 3 palopo": {
+    "principal": "HAIRUDDIN",
+    "npsn": "40307803",
+    "name": "SMAN 3 PALOPO",
+    "city": "Kota Palopo",
+    "akreditasi": "A",
+    "grade12": 418,
+    "totalStudents": 1207
+  },
+  "smkn 1 palopo": {
+    "principal": "Ridwan",
+    "npsn": "40307844",
+    "name": "SMKN 1 PALOPO",
+    "city": "Kota Palopo",
+    "akreditasi": "A",
+    "grade12": 504,
+    "totalStudents": 1476
+  },
+  "smkn 2 palopo": {
+    "principal": "Hakim, S.Pd.,M.Pd.",
+    "npsn": "40307845",
+    "name": "SMKN 2 PALOPO",
+    "city": "Kota Palopo",
+    "akreditasi": "A",
+    "grade12": 350,
+    "totalStudents": 1213
+  },
+  "sman 1 maros": {
+    "principal": "Takbir",
+    "npsn": "40300280",
+    "name": "SMAN 1 MAROS",
+    "city": "Kab. Maros",
+    "akreditasi": "A",
+    "grade12": 361,
+    "totalStudents": 1146
+  },
+  "sman 2 maros": {
+    "principal": "Amir Bakri",
+    "npsn": "40300278",
+    "name": "SMAN 2 MAROS",
+    "city": "Kab. Maros",
+    "akreditasi": "A",
+    "grade12": 134,
+    "totalStudents": 444
+  },
+  "smkn 1 maros": {
+    "principal": "Muhtar",
+    "npsn": "40300203",
+    "name": "SMKN 1 MAROS",
+    "city": "Kab. Maros",
+    "akreditasi": "A",
+    "grade12": 458,
+    "totalStudents": 1426
+  },
+  "sman 1 gowa": {
+    "principal": "Islamuddin",
+    "npsn": "40301034",
+    "name": "SMAN 1 GOWA",
+    "city": "Kab. Gowa",
+    "akreditasi": "A",
+    "grade12": 429,
+    "totalStudents": 1109
+  },
+  "sman 2 gowa": {
+    "principal": "Arifuddin",
+    "npsn": "40301141",
+    "name": "SMAN 2 GOWA",
+    "city": "Kab. Gowa",
+    "akreditasi": "A",
+    "grade12": 398,
+    "totalStudents": 1252
+  },
+  "smkn 1 gowa": {
+    "principal": "Muchlis Jufri",
+    "npsn": "40301040",
+    "name": "SMKN 1 GOWA",
+    "city": "Kab. Gowa",
+    "akreditasi": "A",
+    "grade12": 515,
+    "totalStudents": 1575
+  },
+  "sman 1 bone": {
+    "principal": "Nurani Usman",
+    "npsn": "40500913",
+    "name": "SMAN 1 BONEPANTAI",
+    "city": "Kab. Bone Bolango",
+    "akreditasi": "A",
+    "grade12": 160,
+    "totalStudents": 533
+  },
+  "sman 1 bonepantai": {
+    "principal": "Nurani Usman",
+    "npsn": "40500913",
+    "name": "SMAN 1 BONEPANTAI",
+    "city": "Kab. Bone Bolango",
+    "akreditasi": "A",
+    "grade12": 160,
+    "totalStudents": 533
+  },
+  "sman 2 bone": {
+    "principal": "Muhammad Tahir",
+    "npsn": "40302668",
+    "name": "SMAN 2 BONE",
+    "city": "Kab. Bone",
+    "akreditasi": "A",
+    "grade12": 300,
+    "totalStudents": 940
+  },
+  "sman 1 gresik": {
+    "principal": "Irfan",
+    "npsn": "20500479",
+    "name": "SMAN 1 GRESIK",
+    "city": "Kab. Gresik",
+    "akreditasi": "A",
+    "grade12": 435,
+    "totalStudents": 1287
+  },
+  "sman 1 bandung": {
+    "principal": "Tanty Erlianingsih",
+    "npsn": "20219271",
+    "name": "SMAN 1 BANDUNG",
+    "city": "Kota Bandung",
+    "akreditasi": "A",
+    "grade12": 385,
+    "totalStudents": 1334
+  },
+  "sman 3 bandung": {
+    "principal": "Solihin",
+    "npsn": "20219327",
+    "name": "SMAN 3 BANDUNG",
+    "city": "Kota Bandung",
+    "akreditasi": "A",
+    "grade12": 352,
+    "totalStudents": 1021
+  },
+  "sman 5 bandung": {
+    "principal": "Amat Misnadi",
+    "npsn": "20219309",
+    "name": "SMAN 5 BANDUNG",
+    "city": "Kota Bandung",
+    "akreditasi": "A",
+    "grade12": 360,
+    "totalStudents": 1058
+  },
+  "smkn 1 bandung": {
+    "principal": "Lilis Yuyun",
+    "npsn": "20219178",
+    "name": "SMKN 1 BANDUNG",
+    "city": "Kota Bandung",
+    "akreditasi": "A",
+    "grade12": 450,
+    "totalStudents": 1485
+  },
+  "smkn 3 bandung": {
+    "principal": "Agung Indaryatno",
+    "npsn": "20219145",
+    "name": "SMKN 3 BANDUNG",
+    "city": "Kota Bandung",
+    "akreditasi": "A",
+    "grade12": 630,
+    "totalStudents": 2029
+  },
+  "sman 1 bogor": {
+    "principal": "Atip Suherman",
+    "npsn": "20220342",
+    "name": "SMAN 1 BOGOR",
+    "city": "Kota Bogor",
+    "akreditasi": "A",
+    "grade12": 318,
+    "totalStudents": 1097
+  },
+  "sman 3 bogor": {
+    "principal": "Eva Farida",
+    "npsn": "20220332",
+    "name": "SMAN 3 BOGOR",
+    "city": "Kota Bogor",
+    "akreditasi": "A",
+    "grade12": 323,
+    "totalStudents": 1126
+  },
+  "smkn 1 bogor": {
+    "principal": "Iwan Sutiawan",
+    "npsn": "20220273",
+    "name": "SMKN 1 BOGOR",
+    "city": "Kota Bogor",
+    "akreditasi": "A",
+    "grade12": 408,
+    "totalStudents": 1552
+  },
+  "sman 1 bekasi": {
+    "principal": "Mukaromah",
+    "npsn": "20223020",
+    "name": "SMAN 1 BEKASI",
+    "city": "Kota Bekasi",
+    "akreditasi": "A",
+    "grade12": 428,
+    "totalStudents": 1348
+  },
+  "sman 1 depok": {
+    "principal": "Heni Wulan Sari",
+    "npsn": "20401161",
+    "name": "SMAN 1 DEPOK",
+    "city": "Kab. Sleman",
+    "akreditasi": "A",
+    "grade12": 215,
+    "totalStudents": 647
+  },
+  "smkn 1 depok": {
+    "principal": "Yusuf Supriyanto",
+    "npsn": "20401193",
+    "name": "SMKN 1 DEPOK",
+    "city": "Kab. Sleman",
+    "akreditasi": "A",
+    "grade12": 318,
+    "totalStudents": 962
+  },
+  "sman 1 tangerang": {
+    "principal": "Niniek Nurcahya",
+    "npsn": "20606853",
+    "name": "SMAN 1 Tangerang",
+    "city": "Kota Tangerang",
+    "akreditasi": "A",
+    "grade12": 324,
+    "totalStudents": 883
+  },
+  "smkn 1 tangerang": {
+    "principal": "Arif Prio Wibowo",
+    "npsn": "20606915",
+    "name": "SMKN 1 Tangerang",
+    "city": "Kota Tangerang",
+    "akreditasi": "A",
+    "grade12": 488,
+    "totalStudents": 1475
+  },
+  "sma negeri 1 semarang": {
+    "principal": "Noor Taufiq Saleh",
+    "npsn": "20328867",
+    "name": "SMA NEGERI 1 SEMARANG",
+    "city": "Kota Semarang",
+    "akreditasi": "A",
+    "grade12": 430,
+    "totalStudents": 1280
+  },
+  "sma negeri 3 semarang": {
+    "principal": "Rusmiyanto",
+    "npsn": "20328895",
+    "name": "SMA NEGERI 3 SEMARANG",
+    "city": "Kota Semarang",
+    "akreditasi": "A",
+    "grade12": 429,
+    "totalStudents": 1287
+  },
+  "smk negeri 1 semarang": {
+    "principal": "Ummi Rosydiana",
+    "npsn": "20328948",
+    "name": "SMK NEGERI 1 SEMARANG",
+    "city": "Kota Semarang",
+    "akreditasi": "A",
+    "grade12": 586,
+    "totalStudents": 1786
+  },
+  "sma negeri 1 surakarta": {
+    "principal": "Rosa Herawati",
+    "npsn": "20327966",
+    "name": "SMA NEGERI 1 SURAKARTA",
+    "city": "Kota Surakarta",
+    "akreditasi": "A",
+    "grade12": 392,
+    "totalStudents": 1176
+  },
+  "sma negeri 3 surakarta": {
+    "principal": "Mujapar",
+    "npsn": "20327968",
+    "name": "SMA NEGERI 3 SURAKARTA",
+    "city": "Kota Surakarta",
+    "akreditasi": "A",
+    "grade12": 416,
+    "totalStudents": 1270
+  },
+  "smk negeri 2 surakarta": {
+    "principal": "Sugiyono",
+    "npsn": "20328108",
+    "name": "SMK NEGERI 2 SURAKARTA",
+    "city": "Kota Surakarta",
+    "akreditasi": "A",
+    "grade12": 782,
+    "totalStudents": 2406
+  },
+  "sman 1 yogyakarta": {
+    "principal": "Siti Hajarwati",
+    "npsn": "20403174",
+    "name": "SMAN 1 YOGYAKARTA",
+    "city": "Kota Yogyakarta",
+    "akreditasi": "A",
+    "grade12": 323,
+    "totalStudents": 969
+  },
+  "sman 3 yogyakarta": {
+    "principal": "Fadiyah Suryani",
+    "npsn": "20403178",
+    "name": "SMAN 3 YOGYAKARTA",
+    "city": "Kota Yogyakarta",
+    "akreditasi": "A",
+    "grade12": 252,
+    "totalStudents": 755
+  },
+  "smkn 2 yogyakarta": {
+    "principal": "Moh Rokhis",
+    "npsn": "20403280",
+    "name": "SMKN 2 YOGYAKARTA",
+    "city": "Kota Yogyakarta",
+    "akreditasi": "A",
+    "grade12": 808,
+    "totalStudents": 2555
+  },
+  "sma negeri 1 denpasar": {
+    "principal": "Muhamad Rida",
+    "npsn": "50103127",
+    "name": "SMA Negeri 1 Denpasar",
+    "city": "Kota Denpasar",
+    "akreditasi": "A",
+    "grade12": 429,
+    "totalStudents": 1349
+  },
+  "sma negeri 3 denpasar": {
+    "principal": "Kadek Dwi Rustinawati",
+    "npsn": "50103125",
+    "name": "SMA Negeri 3 Denpasar",
+    "city": "Kota Denpasar",
+    "akreditasi": "A",
+    "grade12": 318,
+    "totalStudents": 1007
+  },
+  "smkn 1 denpasar": {
+    "principal": "I Wayan Mustika",
+    "npsn": "50103118",
+    "name": "SMKN 1 DENPASAR",
+    "city": "Kota Denpasar",
+    "akreditasi": "A",
+    "grade12": 799,
+    "totalStudents": 2336
+  },
+  "smkn 2 denpasar": {
+    "principal": "I Kadek Ksama Putra",
+    "npsn": "50103117",
+    "name": "SMKN 2 DENPASAR",
+    "city": "Kota Denpasar",
+    "akreditasi": "A",
+    "grade12": 343,
+    "totalStudents": 977
+  },
+  "smkn 1 tabanan": {
+    "principal": "I Wayan Sudarsana",
+    "npsn": "50101103",
+    "name": "SMKN 1 TABANAN",
+    "city": "Kab. Tabanan",
+    "akreditasi": "A",
+    "grade12": 298,
+    "totalStudents": 863
+  },
+  "sma negeri 1 mataram": {
+    "principal": "Burhanudin",
+    "npsn": "50204503",
+    "name": "SMA NEGERI 1 MATARAM",
+    "city": "Kota Mataram",
+    "akreditasi": "A",
+    "grade12": 459,
+    "totalStudents": 1434
+  },
+  "sman 2 mataram": {
+    "principal": "Abdul Kadir Alaydrus",
+    "npsn": "50204517",
+    "name": "SMAN 2 MATARAM",
+    "city": "Kota Mataram",
+    "akreditasi": "A",
+    "grade12": 515,
+    "totalStudents": 1658
+  },
+  "smkn 1 mataram": {
+    "principal": "Ruslan",
+    "npsn": "50204507",
+    "name": "SMKN 1 MATARAM",
+    "city": "Kota Mataram",
+    "akreditasi": "A",
+    "grade12": 265,
+    "totalStudents": 878
+  },
+  "sman 1 kupang": {
+    "principal": "Marselina Tua",
+    "npsn": "50304931",
+    "name": "SMAN 1 KUPANG",
+    "city": "Kota Kupang",
+    "akreditasi": "A",
+    "grade12": 419,
+    "totalStudents": 1276
+  },
+  "smkn 1 kupang": {
+    "principal": "Frengki Aprianus Lesiangi",
+    "npsn": "50304998",
+    "name": "SMKN 1 KUPANG",
+    "city": "Kota Kupang",
+    "akreditasi": "A",
+    "grade12": 670,
+    "totalStudents": 2136
+  },
+  "sman 1 medan": {
+    "principal": "Elfi Sahara",
+    "npsn": "10210873",
+    "name": "SMAN 1 MEDAN",
+    "city": "Kota Medan",
+    "akreditasi": "A",
+    "grade12": 425,
+    "totalStudents": 1284
+  },
+  "sman 2 medan": {
+    "principal": "Marsito",
+    "npsn": "10210853",
+    "name": "SMAN 2 MEDAN",
+    "city": "Kota Medan",
+    "akreditasi": "A",
+    "grade12": 413,
+    "totalStudents": 1275
+  },
+  "sman 3 medan": {
+    "principal": "Susianto",
+    "npsn": "10210856",
+    "name": "SMAN 3 MEDAN",
+    "city": "Kota Medan",
+    "akreditasi": "A",
+    "grade12": 428,
+    "totalStudents": 1310
+  },
+  "smkn 1 medan": {
+    "principal": "May Gloria Sabrina Meliala",
+    "npsn": "10210976",
+    "name": "SMKN 1 MEDAN",
+    "city": "Kota Medan",
+    "akreditasi": "A",
+    "grade12": 394,
+    "totalStudents": 1227
+  },
+  "sma negeri 01 palembang": {
+    "principal": "Sugiyono",
+    "npsn": "10603865",
+    "name": "SMA NEGERI 01 PALEMBANG",
+    "city": "Kota Palembang",
+    "akreditasi": "A",
+    "grade12": 430,
+    "totalStudents": 1380
+  },
+  "sman 1 padang": {
+    "principal": "Edy Tohadi",
+    "npsn": "10801963",
+    "name": "SMAN 1 PADANGRATU",
+    "city": "Kab. Lampung Tengah",
+    "akreditasi": "B",
+    "grade12": 75,
+    "totalStudents": 217
+  },
+  "sman 1 padangratu": {
+    "principal": "Edy Tohadi",
+    "npsn": "10801963",
+    "name": "SMAN 1 PADANGRATU",
+    "city": "Kab. Lampung Tengah",
+    "akreditasi": "B",
+    "grade12": 75,
+    "totalStudents": 217
+  },
+  "smkn 1 padang": {
+    "principal": "Adanan",
+    "npsn": "10212249",
+    "name": "SMKN 1 PADANGSIDIMPUAN",
+    "city": "Kota Padang Sidempuan",
+    "akreditasi": "A",
+    "grade12": 596,
+    "totalStudents": 1858
+  },
+  "smkn 1 padangsidimpuan": {
+    "principal": "Adanan",
+    "npsn": "10212249",
+    "name": "SMKN 1 PADANGSIDIMPUAN",
+    "city": "Kota Padang Sidempuan",
+    "akreditasi": "A",
+    "grade12": 596,
+    "totalStudents": 1858
+  },
+  "sman 1 batam": {
+    "principal": "M Syurman Rizal",
+    "npsn": "11000360",
+    "name": "SMAN 1 BATAM",
+    "city": "Kota Batam",
+    "akreditasi": "A",
+    "grade12": 549,
+    "totalStudents": 1548
+  }
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "name": "SMAN 1 AMBON",
+    "npsn": "60102008",
+    "principal": "Elonamayo Laturiuw",
+    "akreditasi": "A",
+    "grade12": 554,
+    "totalStudents": 1268,
+    "type": "SMA Negeri",
+    "sekolah_id": "4c8c345a-8d71-4e48-b706-b9bab6fdb2aa"
+  },
+  {
+    "name": "SMAN 2 AMBON",
+    "npsn": "60102006",
+    "principal": "Ferdinan Philips Soumokil",
+    "akreditasi": "A",
+    "grade12": 503,
+    "totalStudents": 1234,
+    "type": "SMA Negeri",
+    "sekolah_id": "04b81408-1f05-4d7b-8bac-1b18a1fcc8f6"
+  },
+  {
+    "name": "SMAN 3 AMBON",
+    "npsn": "60102005",
+    "principal": "Yosina Hetharion",
+    "akreditasi": "A",
+    "grade12": 306,
+    "totalStudents": 890,
+    "type": "SMA Negeri",
+    "sekolah_id": "b69ab668-1299-49b6-b360-ec51eef30e89"
+  },
+  {
+    "name": "SMAN 4 AMBON",
+    "npsn": "60102004",
+    "principal": "Mezack Tentua",
+    "akreditasi": "A",
+    "grade12": 355,
+    "totalStudents": 1136,
+    "type": "SMA Negeri",
+    "sekolah_id": "b83cfe44-57cc-42ce-8a8b-857160d5c24b"
+  },
+  {
+    "name": "SMAN 5 AMBON",
+    "npsn": "60102002",
+    "principal": "HEMIAL MIZLEM MATULESSY",
+    "akreditasi": "A",
+    "grade12": 294,
+    "totalStudents": 925,
+    "type": "SMA Negeri",
+    "sekolah_id": "75540494-d9ad-49ae-9a52-42d450e5fcd4"
+  },
+  {
+    "name": "SMAN 6 AMBON",
+    "npsn": "60102013",
+    "principal": "NIKOLAUS PILLIDOR RUMTILY",
+    "akreditasi": "B",
+    "grade12": 75,
+    "totalStudents": 195,
+    "type": "SMA Negeri",
+    "sekolah_id": "2a794717-87d3-494e-b992-9b190f4f557e"
+  },
+  {
+    "name": "SMAN 7 AMBON",
+    "npsn": "60102014",
+    "principal": "Willem  Rumangun",
+    "akreditasi": "A",
+    "grade12": 120,
+    "totalStudents": 378,
+    "type": "SMA Negeri",
+    "sekolah_id": "bc176bce-323a-4f3b-9bb4-1f719a65ed5e"
+  },
+  {
+    "name": "SMAN 8 AMBON",
+    "npsn": "60102015",
+    "principal": "Martha Waas",
+    "akreditasi": "A",
+    "grade12": 45,
+    "totalStudents": 139,
+    "type": "SMA Negeri",
+    "sekolah_id": "01e119fd-f873-4a19-9f69-2f8c4c508e8c"
+  },
+  {
+    "name": "SMAN 9 AMBON",
+    "npsn": "60102025",
+    "principal": "MARIA GURETY DUMATUBUN",
+    "akreditasi": "B",
+    "grade12": 80,
+    "totalStudents": 250,
+    "type": "SMA Negeri",
+    "sekolah_id": "9d5b8bed-a275-4c62-9f59-72fb2e704ff5"
+  },
+  {
+    "name": "SMAN 10 AMBON",
+    "npsn": "60102007",
+    "principal": "Jetty Latumaerissa",
+    "akreditasi": "A",
+    "grade12": 152,
+    "totalStudents": 494,
+    "type": "SMA Negeri",
+    "sekolah_id": "770684a8-f4b9-430b-a13d-17179cb87432"
+  },
+  {
+    "name": "SMAN 11 AMBON",
+    "npsn": "60102965",
+    "principal": "Zakiyah Dwi Saputri",
+    "akreditasi": "A",
+    "grade12": 491,
+    "totalStudents": 1324,
+    "type": "SMA Negeri",
+    "sekolah_id": "091d6260-00c0-4886-974d-3469f7e6adb4"
+  },
+  {
+    "name": "SMAN 12 AMBON",
+    "npsn": "60103097",
+    "principal": "Dorthea Adriaansz",
+    "akreditasi": "B",
+    "grade12": 230,
+    "totalStudents": 792,
+    "type": "SMA Negeri",
+    "sekolah_id": "01e1a279-7a9e-42f3-a13a-056dfdf2c4c8"
+  },
+  {
+    "name": "SMAN 13 AMBON",
+    "npsn": "60102966",
+    "principal": "Soleman Ahmad",
+    "akreditasi": "A",
+    "grade12": 407,
+    "totalStudents": 1188,
+    "type": "SMA Negeri",
+    "sekolah_id": "dd28def2-db9c-452e-8dea-61f178b64dab"
+  },
+  {
+    "name": "SMAN 14 AMBON",
+    "npsn": "60103406",
+    "principal": "Sonya Elly",
+    "akreditasi": "B",
+    "grade12": 54,
+    "totalStudents": 153,
+    "type": "SMA Negeri",
+    "sekolah_id": "f23b6670-081c-49da-894c-63e526e04dec"
+  },
+  {
+    "name": "SMAN SIWALIMA AMBON",
+    "npsn": "60103098",
+    "principal": "LA SINI LA HAYA",
+    "akreditasi": "A",
+    "grade12": 149,
+    "totalStudents": 577,
+    "type": "SMA Negeri",
+    "sekolah_id": "d00a1aee-c1e9-43c6-bab6-6371a7860d0f"
+  },
+  {
+    "name": "SMKN 1 AMBON",
+    "npsn": "60102001",
+    "principal": "Simon Sahusilawane",
+    "akreditasi": "A",
+    "grade12": 158,
+    "totalStudents": 717,
+    "type": "SMK Negeri",
+    "sekolah_id": "9b006c5f-5950-4098-82af-8ad26c3dceac"
+  },
+  {
+    "name": "SMKN 2 AMBON",
+    "npsn": "60101998",
+    "principal": "Salem Nurdin",
+    "akreditasi": "A",
+    "grade12": 170,
+    "totalStudents": 539,
+    "type": "SMK Negeri",
+    "sekolah_id": "aa444c3e-ad96-4dbd-860a-7d2bd3026fb4"
+  },
+  {
+    "name": "SMKN 3 AMBON",
+    "npsn": "60101987",
+    "principal": "Micha Walaluhun",
+    "akreditasi": "B",
+    "grade12": 270,
+    "totalStudents": 919,
+    "type": "SMK Negeri",
+    "sekolah_id": "e64733fc-1c52-4e69-b9b1-c30e063bf1db"
+  },
+  {
+    "name": "SMKN 4 AMBON",
+    "npsn": "60101973",
+    "principal": "Abraham Wendy Polnaya",
+    "akreditasi": "B",
+    "grade12": 133,
+    "totalStudents": 422,
+    "type": "SMK Negeri",
+    "sekolah_id": "807848d4-6f34-4215-8bda-d48c5fa1566b"
+  },
+  {
+    "name": "SMKN 5 AMBON",
+    "npsn": "60101983",
+    "principal": "Linda H. Lokra",
+    "akreditasi": "A",
+    "grade12": 72,
+    "totalStudents": 191,
+    "type": "SMK Negeri",
+    "sekolah_id": "240e2ec9-136b-4370-84e7-f07f34a05bd1"
+  },
+  {
+    "name": "SMKN 6 AMBON",
+    "npsn": "60103099",
+    "principal": "Donald Glen Soumeru",
+    "akreditasi": "B",
+    "grade12": 154,
+    "totalStudents": 476,
+    "type": "SMK Negeri",
+    "sekolah_id": "12f69a0d-a6dd-41d4-a540-1e3b34e7d5e9"
+  },
+  {
+    "name": "SMKN 7 AMBON",
+    "npsn": "60101997",
+    "principal": "La Uju",
+    "akreditasi": "B",
+    "grade12": 185,
+    "totalStudents": 603,
+    "type": "SMK Negeri",
+    "sekolah_id": "7bcce3ae-cd93-49b5-9673-61840d32ed7a"
+  },
+  {
+    "name": "SMK NEGERI 8 AMBON",
+    "npsn": "69860529",
+    "principal": "Johanis Stenly Akyuwen",
+    "akreditasi": "B",
+    "grade12": 24,
+    "totalStudents": 62,
+    "type": "SMK Negeri",
+    "sekolah_id": "4aa24538-0b6c-47b6-b30a-0c36cb1095fa"
+  },
+  {
+    "name": "SMAS XAVERIUS AMBON",
+    "npsn": "60102016",
+    "principal": "Gerardina Elsoin",
+    "akreditasi": "A",
+    "grade12": 92,
+    "totalStudents": 442,
+    "type": "SMA Swasta",
+    "sekolah_id": "3638c1ed-b8ac-4a94-8907-cead0e519550"
+  },
+  {
+    "name": "SMAS KRISTEN YPKPM",
+    "npsn": "60102021",
+    "principal": "Donald Wolter Dias",
+    "akreditasi": "A",
+    "grade12": 89,
+    "totalStudents": 469,
+    "type": "SMA Swasta",
+    "sekolah_id": "4589cd21-291d-440f-a09f-af9700c2b33f"
+  },
+  {
+    "name": "SMA MUHAMMADIYAH AMBON",
+    "npsn": "60102019",
+    "principal": "SITTI RAMLAH MARASABESSY",
+    "akreditasi": "A",
+    "grade12": 20,
+    "totalStudents": 71,
+    "type": "SMA Swasta",
+    "sekolah_id": "ef2dde96-9d94-4e2a-8119-994e9393c172"
+  },
+  {
+    "name": "SMAS KRISTEN REHOBOTH",
+    "npsn": "60102022",
+    "principal": "Salomina Patty",
+    "akreditasi": "B",
+    "grade12": 43,
+    "totalStudents": 178,
+    "type": "SMA Swasta",
+    "sekolah_id": "bb4d48ea-3355-47f1-b139-a89edb5a791c"
+  },
+  {
+    "name": "SMAS ANGKASA PATTIMURA AMBON",
+    "npsn": "60102023",
+    "principal": "Sofia Florensia De Lima",
+    "akreditasi": "A",
+    "grade12": 61,
+    "totalStudents": 221,
+    "type": "SMA Swasta",
+    "sekolah_id": "49d093e0-4872-4663-8038-f09fcec33317"
+  }
+]
